@@ -4,7 +4,6 @@ import { ArrowUpRight } from "lucide-react"
 import Link from "next/link"
 
 export default function BlogCard({ post }: { post: BlogPost }) {
-  console.log(post)
   return (
     <Link href={`/blog/${post.slug}`}>
       <article className="group relative flex min-h-85 flex-col bg-blog-surface p-6 transition-colors duration-300 hover:bg-blog-surface-hover">
