@@ -104,9 +104,7 @@ export default function ProfilePage() {
       />
 
       <div className="relative mx-auto max-w-7xl px-6 py-12 lg:px-8 lg:py-16">
-        {/* ================================================================ */}
         {/* HEADER                                                           */}
-        {/* ================================================================ */}
 
         <header className="mb-10">
           <div className="mb-4 flex items-center gap-3 font-mono text-[10px] tracking-[0.22em] text-blog-accent/70">
@@ -145,9 +143,7 @@ export default function ProfilePage() {
           </div>
         </header>
 
-        {/* ================================================================ */}
         {/* PROFILE IDENTITY                                                 */}
-        {/* ================================================================ */}
 
         <section className="relative overflow-hidden border border-blog-border-strong bg-blog-surface-raised">
           {/* Accent line */}
@@ -209,9 +205,7 @@ export default function ProfilePage() {
           </div>
         </section>
 
-        {/* ================================================================ */}
         {/* STATS                                                            */}
-        {/* ================================================================ */}
 
         <section className="grid grid-cols-2 border-x border-b border-blog-border-strong md:grid-cols-4">
           <Stat value="24" label="Posts read" />
@@ -220,14 +214,10 @@ export default function ProfilePage() {
           <Stat value="03" label="Courses active" />
         </section>
 
-        {/* ================================================================ */}
         {/* MAIN GRID                                                        */}
-        {/* ================================================================ */}
 
         <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_360px]">
-          {/* ============================================================ */}
           {/* LEFT COLUMN                                                  */}
-          {/* ============================================================ */}
 
           <div className="space-y-8">
             {/* LEARNING */}
@@ -368,9 +358,7 @@ export default function ProfilePage() {
             </DashboardSection>
           </div>
 
-          {/* ============================================================ */}
           {/* RIGHT COLUMN                                                 */}
-          {/* ============================================================ */}
 
           <div className="space-y-8">
             {/* ACTIVITY */}
@@ -482,9 +470,7 @@ export default function ProfilePage() {
           </div>
         </div>
 
-        {/* ================================================================ */}
         {/* ACCOUNT FOOTER                                                  */}
-        {/* ================================================================ */}
 
         <footer className="mt-10 flex flex-col justify-between gap-4 border-t border-blog-border-strong pt-6 font-mono text-[10px] uppercase tracking-wide text-blog-faint md:flex-row">
           <span>ACCOUNT_CREATED // SEP_2026</span>
@@ -499,9 +485,7 @@ export default function ProfilePage() {
   )
 }
 
-/* ======================================================================== */
 /* COMPONENTS                                                              */
-/* ======================================================================== */
 
 function DashboardSection({
   eyebrow,

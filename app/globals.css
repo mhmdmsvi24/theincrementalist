@@ -1,12 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@200..800&display=swap');
+
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
+
+* {
+    font-family: "Changa";
+}
 
 :root {
   /* ─────────────────────────────────────────────
      Core
      ───────────────────────────────────────────── */
-
   --background: #030712;
   --foreground: #cbd5e1;
 
