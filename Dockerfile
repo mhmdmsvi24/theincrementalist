@@ -1,3 +1,6 @@
+
+# syntax=docker/dockerfile:1
+
 FROM node:24.24.0-bookworm-slim AS base
 
 ENV PNPM_HOME="/pnpm"
