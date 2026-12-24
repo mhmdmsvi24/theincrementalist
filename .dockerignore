@@ -1,0 +1,17 @@
+.git
+.github
+node_modules
+.next
+out
+coverage
+dist
+
+.env
+.env.*
+!.env.example
+
+*.log
+*.tsbuildinfo
+
+lib/generated/prisma
+app/generated/prisma
