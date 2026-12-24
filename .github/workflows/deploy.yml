@@ -40,12 +40,25 @@ jobs:
             type=raw,value=latest
             type=sha
 
-      - name: Build and push
+      - name: Build and push production image
         uses: docker/build-push-action@v6
         with:
           context: .
+          target: runner
           push: true
-          tags: ${{ steps.meta.outputs.tags }}
+          tags: |
+            ghcr.io/mhmdmsvi24/theincrementalist:latest
+            ghcr.io/mhmdmsvi24/theincrementalist:sha-${{ github.sha }}
           labels: ${{ steps.meta.outputs.labels }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
+
+      - name: Build and push migration image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          target: migrator
+          push: true
+          tags: |
+            ghcr.io/mhmdmsvi24/theincrementalist:migrator
+          cache-from: type=gha

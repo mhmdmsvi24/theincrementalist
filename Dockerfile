@@ -34,6 +34,12 @@ COPY . .
 RUN pnpm prisma generate
 RUN pnpm build
 
+
+# Migration runner
+FROM builder AS migrator
+
+CMD ["pnpm", "prisma", "migrate", "deploy"]
+
 # Production
 FROM node:24.24.0-bookworm-slim AS runner
 
