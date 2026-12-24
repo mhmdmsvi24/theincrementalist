@@ -100,7 +100,7 @@ export default function ProfilePage() {
       {/* Ambient glow */}
       <div
         aria-hidden
-        className="pointer-events-none absolute -right-64 top-20 h-150 w-150 rounded-full bg-cyan-500/[0.035] blur-[140px]"
+        className="pointer-events-none absolute top-20 -right-64 h-150 w-150 rounded-full bg-cyan-500/[0.035] blur-[140px]"
       />
 
       <div className="relative mx-auto max-w-7xl px-6 py-12 lg:px-8 lg:py-16">
@@ -152,11 +152,11 @@ export default function ProfilePage() {
           {/* Decorative geometry */}
           <div
             aria-hidden
-            className="pointer-events-none absolute right-[-10%] top-0 h-full w-[50%] opacity-20"
+            className="pointer-events-none absolute top-0 right-[-10%] h-full w-[50%] opacity-20"
           >
-            <div className="absolute right-0 top-20 h-px w-full rotate-[-20deg] bg-linear-to-r from-transparent via-cyan-400/30 to-transparent" />
+            <div className="absolute top-20 right-0 h-px w-full rotate-[-20deg] bg-linear-to-r from-transparent via-cyan-400/30 to-transparent" />
 
-            <div className="absolute right-0 top-32 h-px w-[80%] rotate-[-20deg] bg-linear-to-r from-transparent via-indigo-400/20 to-transparent" />
+            <div className="absolute top-32 right-0 h-px w-[80%] rotate-[-20deg] bg-linear-to-r from-transparent via-indigo-400/20 to-transparent" />
           </div>
 
           <div className="relative p-6 lg:p-8">
@@ -169,9 +169,7 @@ export default function ProfilePage() {
 
                 <div>
                   <div className="flex flex-wrap items-center gap-3">
-                    <h2 className="text-2xl font-semibold">
-                      {profile.name}
-                    </h2>
+                    <h2 className="text-2xl font-semibold">{profile.name}</h2>
 
                     <span className="border border-cyan-400/20 bg-cyan-400/5 px-2 py-1 font-mono text-[9px] tracking-[0.15em] text-blog-accent">
                       MEMBER
@@ -261,7 +259,7 @@ export default function ProfilePage() {
                     </div>
 
                     <div className="mt-4 flex justify-end">
-                      <button className="flex items-center gap-1 font-mono text-[10px] uppercase tracking-wide text-blog-dim transition hover:text-blog-accent">
+                      <button className="flex items-center gap-1 font-mono text-[10px] tracking-wide text-blog-dim uppercase transition hover:text-blog-accent">
                         Continue
                         <ChevronRight size={12} />
                       </button>
@@ -297,11 +295,7 @@ export default function ProfilePage() {
                   />
 
                   <div className="md:col-span-2">
-                    <InputField
-                      label="Email"
-                      value={profile.email}
-                      disabled
-                    />
+                    <InputField label="Email" value={profile.email} disabled />
                   </div>
 
                   <div className="flex justify-end md:col-span-2">
@@ -317,15 +311,9 @@ export default function ProfilePage() {
               ) : (
                 <div className="grid gap-x-8 gap-y-7 md:grid-cols-2">
                   <InfoField label="Full name" value={profile.name} />
-                  <InfoField
-                    label="Username"
-                    value={`@${profile.username}`}
-                  />
+                  <InfoField label="Username" value={`@${profile.username}`} />
                   <InfoField label="Email" value={profile.email} />
-                  <InfoField
-                    label="Member since"
-                    value="September 2026"
-                  />
+                  <InfoField label="Member since" value="September 2026" />
                 </div>
               )}
             </DashboardSection>
@@ -338,11 +326,7 @@ export default function ProfilePage() {
               description="Links displayed on your public profile."
             >
               <div className="space-y-2">
-                <SocialInput
-                  icon={Send}
-                  label="Telegram"
-                  value="t.me/mmd"
-                />
+                <SocialInput icon={Send} label="Telegram" value="t.me/mmd" />
 
                 <SocialInput
                   icon={AtSign}
@@ -351,7 +335,7 @@ export default function ProfilePage() {
                 />
               </div>
 
-              <button className="mt-5 flex items-center gap-2 font-mono text-[10px] uppercase tracking-wide text-blog-accent transition hover:text-blog-accent-hover">
+              <button className="mt-5 flex items-center gap-2 font-mono text-[10px] tracking-wide text-blog-accent uppercase transition hover:text-blog-accent-hover">
                 <span className="text-base">+</span>
                 Add another profile
               </button>
@@ -398,7 +382,7 @@ export default function ProfilePage() {
                 })}
               </div>
 
-              <button className="mt-4 flex items-center gap-1 font-mono text-[10px] uppercase tracking-wide text-blog-accent transition hover:text-blog-accent-hover">
+              <button className="mt-4 flex items-center gap-1 font-mono text-[10px] tracking-wide text-blog-accent uppercase transition hover:text-blog-accent-hover">
                 View activity
                 <ChevronRight size={12} />
               </button>
@@ -426,13 +410,13 @@ export default function ProfilePage() {
                   </div>
                 </div>
 
-                <button className="mt-4 flex h-9 w-full items-center justify-center gap-2 border border-blog-border-strong font-mono text-[10px] uppercase tracking-wide text-blog-subtle transition hover:border-white/20 hover:text-slate-200">
+                <button className="mt-4 flex h-9 w-full items-center justify-center gap-2 border border-blog-border-strong font-mono text-[10px] tracking-wide text-blog-subtle uppercase transition hover:border-white/20 hover:text-slate-200">
                   <KeyRound size={13} />
                   Change password
                 </button>
               </div>
 
-              <div className="mt-4 flex items-center gap-2 font-mono text-[10px] uppercase tracking-wide text-emerald-400">
+              <div className="mt-4 flex items-center gap-2 font-mono text-[10px] tracking-wide text-emerald-400 uppercase">
                 <Check size={12} />
                 System secure
               </div>
@@ -455,12 +439,12 @@ export default function ProfilePage() {
                 </p>
 
                 <div className="mt-4 grid grid-cols-2 gap-2">
-                  <button className="flex h-9 items-center justify-center gap-2 border border-blog-border-strong font-mono text-[10px] uppercase text-blog-subtle transition hover:border-white/20 hover:text-slate-200">
+                  <button className="flex h-9 items-center justify-center gap-2 border border-blog-border-strong font-mono text-[10px] text-blog-subtle uppercase transition hover:border-white/20 hover:text-slate-200">
                     <ExternalLink size={12} />
                     View
                   </button>
 
-                  <button className="flex h-9 items-center justify-center gap-2 border border-blog-border-strong font-mono text-[10px] uppercase text-blog-subtle transition hover:border-white/20 hover:text-slate-200">
+                  <button className="flex h-9 items-center justify-center gap-2 border border-blog-border-strong font-mono text-[10px] text-blog-subtle uppercase transition hover:border-white/20 hover:text-slate-200">
                     <Share2 size={12} />
                     Share
                   </button>
@@ -472,7 +456,7 @@ export default function ProfilePage() {
 
         {/* ACCOUNT FOOTER                                                  */}
 
-        <footer className="mt-10 flex flex-col justify-between gap-4 border-t border-blog-border-strong pt-6 font-mono text-[10px] uppercase tracking-wide text-blog-faint md:flex-row">
+        <footer className="mt-10 flex flex-col justify-between gap-4 border-t border-blog-border-strong pt-6 font-mono text-[10px] tracking-wide text-blog-faint uppercase md:flex-row">
           <span>ACCOUNT_CREATED // SEP_2026</span>
 
           <button className="flex items-center gap-2 transition hover:text-blog-muted">
@@ -511,13 +495,9 @@ function DashboardSection({
           </span>
         </div>
 
-        <h2 className="text-sm font-medium text-slate-200">
-          {title}
-        </h2>
+        <h2 className="text-sm font-medium text-slate-200">{title}</h2>
 
-        <p className="mt-1 text-xs text-blog-dim">
-          {description}
-        </p>
+        <p className="mt-1 text-xs text-blog-dim">{description}</p>
       </header>
 
       <div className="p-5">{children}</div>
@@ -525,13 +505,7 @@ function DashboardSection({
   )
 }
 
-function Stat({
-  value,
-  label,
-}: {
-  value: string
-  label: string
-}) {
+function Stat({ value, label }: { value: string; label: string }) {
   return (
     <div className="border-r border-blog-border-strong bg-[#0f172a] px-5 py-5 last:border-r-0">
       <div className="font-mono text-xl font-medium text-slate-200">
@@ -545,13 +519,7 @@ function Stat({
   )
 }
 
-function InfoField({
-  label,
-  value,
-}: {
-  label: string
-  value: string
-}) {
+function InfoField({ label, value }: { label: string; value: string }) {
   return (
     <div>
       <p className="font-mono text-[9px] tracking-[0.15em] text-blog-faint uppercase">
@@ -584,7 +552,7 @@ function InputField({
         value={value}
         disabled={disabled}
         onChange={(e) => onChange?.(e.target.value)}
-        className="mt-2 h-10 w-full border border-blog-border-strong bg-blog-page px-3 text-sm text-blog-text-secondary outline-none transition focus:border-blog-accent-border disabled:cursor-not-allowed disabled:opacity-40"
+        className="mt-2 h-10 w-full border border-blog-border-strong bg-blog-page px-3 text-sm text-blog-text-secondary transition outline-none focus:border-blog-accent-border disabled:cursor-not-allowed disabled:opacity-40"
       />
     </label>
   )

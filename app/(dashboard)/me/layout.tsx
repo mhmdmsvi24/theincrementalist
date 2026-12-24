@@ -6,9 +6,11 @@ export default function ProfileLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
-  return <>
-    <Navbar />
-    {children}
-    <Footer />
-  </>
+  return (
+    <>
+      <Navbar />
+      {children}
+      <Footer />
+    </>
+  )
 }

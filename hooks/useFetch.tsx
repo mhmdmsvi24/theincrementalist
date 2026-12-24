@@ -34,7 +34,7 @@ type UseFetchResult<T> = {
 
 export function useFetch<T>(
   url: string,
-  options: UseFetchOptions = {},
+  options: UseFetchOptions = {}
 ): UseFetchResult<T> {
   const {
     params,
@@ -54,8 +54,8 @@ export function useFetch<T>(
   // restart the effect unless their actual values change.
   const queryString = new URLSearchParams(
     Object.entries(params ?? {}).flatMap(([key, value]) =>
-      value == null ? [] : [[key, String(value)]],
-    ),
+      value == null ? [] : [[key, String(value)]]
+    )
   ).toString()
 
   const requestUrl = queryString
@@ -93,9 +93,7 @@ export function useFetch<T>(
         const fetchError: FetchError = axios.isAxiosError(err)
           ? {
               message:
-                err.response?.data?.message ??
-                err.message ??
-                "Request failed",
+                err.response?.data?.message ?? err.message ?? "Request failed",
               status: err.response?.status,
             }
           : {

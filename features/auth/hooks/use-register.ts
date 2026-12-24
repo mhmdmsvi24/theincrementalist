@@ -3,10 +3,9 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query"
 import { toast } from "sonner"
 
-import { register } from "@/lib/auth-api"
-import { useAuthStore } from "@/stores/auth-store"
-
 import { useRouter } from "next/navigation"
+import { useAuthStore } from "../store/auth-store"
+import { register } from "../api/auth-api"
 
 export function useRegister() {
   const router = useRouter()

@@ -5,7 +5,7 @@ export default function BlogPostPageMarkdown({
   children,
 }: {
   children?: string | null | undefined
-  }) {
+}) {
   return (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}

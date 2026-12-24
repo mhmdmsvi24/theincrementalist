@@ -21,10 +21,8 @@ export default function RootLayout({
         caacupeOne.variable
       )}
     >
-      <body className="relative font-vazir bg-linear-to-b from-background from-60% rounded to-indigo-600/30">
-        <Providers>
-          {children}
-        </Providers>
+      <body className="relative rounded bg-linear-to-b from-background from-60% to-indigo-600/30 font-vazir">
+        <Providers>{children}</Providers>
       </body>
     </html>
   )

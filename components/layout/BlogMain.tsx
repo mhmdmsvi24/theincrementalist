@@ -60,7 +60,7 @@ export function BlogMain() {
   const total = result?.pagination.total ?? 0
   const totalPages = result?.pagination.totalPages ?? 0
   const isInitialLoading = isLoading || (!result && !isError)
-  
+
   return (
     <main className="bg-blog-page">
       <section className="relative">

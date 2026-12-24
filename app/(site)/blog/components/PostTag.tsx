@@ -12,11 +12,12 @@ export default function PostTag({
     <Link
       href={`/blog?children=${encodeURIComponent(children)}`}
       className={cn(
-        "px-3 font-mono group text-[16px] flex items-center justify-center gap-2 tracking-[0.12em] text-blog-muted uppercase transition-colors hover:border-cyan-400/40 hover:bg-cyan-400/4 hover:text-blog-accent",
+        "group flex items-center justify-center gap-2 px-3 font-mono text-[16px] tracking-[0.12em] text-blog-muted uppercase transition-colors hover:border-cyan-400/40 hover:bg-cyan-400/4 hover:text-blog-accent",
         className
       )}
     >
-      [ <span className="group-hover:animate-neon text-[12px]">{children}</span> ]
+      [ <span className="text-[12px] group-hover:animate-neon">{children}</span>{" "}
+      ]
     </Link>
   )
 }

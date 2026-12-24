@@ -14,7 +14,12 @@ export default function HAndS({
   children?: React.ReactNode
 }) {
   return (
-    <div className={cn("flex flex-col text-center gap-2 md:gap-3 pt-40 px-2", className)}>
+    <div
+      className={cn(
+        "flex flex-col gap-2 px-2 pt-40 text-center md:gap-3",
+        className
+      )}
+    >
       <p
         className={cn(
           "text-md font-bold text-foreground sm:leading-14",

@@ -1,5 +1,5 @@
 import { api } from "@/lib/api"
-import type { AuthUser } from "@/stores/auth-store"
+import type { AuthUser } from "../store/auth-store"
 
 type AuthResponse = {
   user: AuthUser

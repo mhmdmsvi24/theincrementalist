@@ -55,7 +55,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
   const headings = getHeadings(post.content)
   const postNumber = String(post.id).padStart(3, "0")
-  
+
   return (
     <main className="incrementalist-grid relative min-h-screen overflow-hidden bg-blog-page text-blog-text">
       <header className="border-b border-blog-border">
@@ -65,11 +65,11 @@ export default async function BlogPostPage({ params }: PageProps) {
           <div className="max-w-5xl">
             <PostDocData category={post.category} postNumber={postNumber} />
 
-            <h1 className="max-w-4xl text-2xl md:text-4xl leading-[1.12] font-semibold tracking-[-0.035em] sm:text-5xl lg:text-6xl xl:text-[4.5rem]">
+            <h1 className="max-w-4xl text-2xl leading-[1.12] font-semibold tracking-[-0.035em] sm:text-5xl md:text-4xl lg:text-6xl xl:text-[4.5rem]">
               {post.title}
             </h1>
 
-            <p className="mt-8 max-w-3xl text-md md:text-lg leading-8 text-blog-muted sm:text-xl">
+            <p className="text-md mt-8 max-w-3xl leading-8 text-blog-muted sm:text-xl md:text-lg">
               {post.excerpt}
             </p>
 

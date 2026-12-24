@@ -1,8 +1,8 @@
 "use client"
 
 import { useMutation, useQueryClient } from "@tanstack/react-query"
-import { logout } from "@/lib/auth-api"
-import { useAuthStore } from "@/stores/auth-store"
+import { useAuthStore } from "../store/auth-store"
+import { logout } from "../api/auth-api"
 
 export function useLogout() {
   const queryClient = useQueryClient()

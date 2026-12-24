@@ -1,7 +1,13 @@
 import { formatPersianDate } from "@/lib/utils"
 import { CalendarDays, Clock } from "lucide-react"
 
-export default function BlogDateAndDuration({ publishedAt, readTime }: {publishedAt: Date | null, readTime: number}) {
+export default function BlogDateAndDuration({
+  publishedAt,
+  readTime,
+}: {
+  publishedAt: Date | null
+  readTime: number
+}) {
   return (
     <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4 pt-6">
       <div className="flex items-center gap-3">

@@ -6,9 +6,7 @@ export default function SiteLayout({
 }) {
   return (
     <>
-      <SiteShell>
-        {children}
-      </SiteShell>
+      <SiteShell>{children}</SiteShell>
     </>
   )
 }

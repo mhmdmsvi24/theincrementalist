@@ -46,10 +46,7 @@ export async function GET(request: NextRequest) {
     const [posts, total] = await prisma.$transaction([
       prisma.post.findMany({
         where,
-        orderBy: [
-          { publishedAt: "desc" },
-          { id: "desc" },
-        ],
+        orderBy: [{ publishedAt: "desc" }, { id: "desc" }],
         skip: (page - 1) * limit,
         take: limit,
         select: {
