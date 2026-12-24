@@ -18,6 +18,8 @@ type PostSearchParams = {
   q: string | undefined
 }
 
+export const dynamic = "force-dynamic"
+
 export function BlogMain() {
   const [query, setQuery] = useState("")
   const [debouncedQuery, setDebouncedQuery] = useState("")
